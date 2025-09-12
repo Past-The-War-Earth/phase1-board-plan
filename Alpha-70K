@@ -36,3 +36,7 @@ Positioning of messenger figures when not relaying messages is automatic based o
 Messengers pick the middle-of-the-path available square between the squad and platoon commanders.
 
 Simulation is won when the opposing leutenant leaves the map on their side of the board
+
+9/12/2025
+
+PS is recovered when there is no conflicting opposing Private unit pressure at 1 point per 3 turns.
