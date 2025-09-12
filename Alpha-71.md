@@ -12,4 +12,5 @@ Simulation is ended when both platoon commanders are at the edge of their end of
 
 Text communication between commanders of the same unit is introduced.
 
+Morale is recovered at 1 point per 2 turns when health of all Privates in the team is above 5.  ?Morale is reduced in the reverse order, when health of any private in the team is below 5?
 ...
