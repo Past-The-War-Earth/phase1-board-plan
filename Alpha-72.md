@@ -8,4 +8,6 @@ Map is expanded to 100x100
 
 3 Platoons are present.  3 Company commanders are present.  3 messenger units per platoon become company level units, positioned in the middle between the Company command and the Plantoon command.
 
+Company commands are relayed to Platoon commander participants the same turn the messenger arrives in a square adjacent to them.  Company commands are on per platoon or squad level.  They are interpreted by Platoon commanders who in turn give their orders.
+
 Simulation is ended when all 3 Company commanders are at the edge of their end of the map and continue off the map the following turn.
