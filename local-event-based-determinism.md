@@ -13,4 +13,4 @@ versions will work exactly the same (due to all actions being sequentially times
 
 And:
 
-To accomplish that all of the basic [Дерево, Очередь, Общая Связанность](https://github.com/Data-Independence-Network/trunk-core/blob/main/docs/History_Drivers_and_Overview.md) concepts needed will be implemented on the server, with one trunk in A~70*K and 2 trunks in A-70K, utilizing the Cross-Trunk Timestamp Stream idea.
+To accomplish that all of the basic [Дерево, Очередь, Общая Связанность](https://github.com/Data-Independence-Network/trunk-core/blob/main/docs/History_Drivers_and_Overview.md) concepts needed will be implemented on the server, with one trunk in A~70*K and 2 trunks in A-70K, utilizing the Cross-Trunk Timestamp [Stream](https://github.com/Data-Independence-Network/trunk-core/issues/3) idea.
