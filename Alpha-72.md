@@ -11,3 +11,9 @@ Map is expanded to 100x100
 Company commands are relayed to Platoon commander participants the same turn the messenger arrives in a square adjacent to them.  Company commands are on per platoon or squad level.  They are interpreted by Platoon commanders who in turn give their orders.
 
 Simulation is ended when all 3 Company commanders are at the edge of their end of the map and continue off the map the following turn.
+
+Update: 9/12/2025
+
+Medical Personnel Units are introduced.  Medic approaches a Private and when adjacent the Private shape lowers backwards on it's shield.  Parametic Units evaculate the on-the-shield Private shape to either the now Field Hospital abstract tent shape on the right (of health is below 3) or to the field practicioner (if health below 5). On field recovery is one unit per turn.  Physical Commander gains the evacuation command down to 2 unit levels below.  Command from Company level is interpreted at Platoon level commander.
+
+Medical personnel units move around or with the units in the same square, at one square per turn.
