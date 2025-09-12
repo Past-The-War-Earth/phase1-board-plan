@@ -1,0 +1,9 @@
+Second alpha release:
+
+The figures become 3d cones with small circles added on top them.  The view becomes overhead 3d @ 50 unit height, right over the lieutenant's position.  No more flipping of shapes since the oval shield position is now in 3rd.
+
+The morale lieutenant position is introduced.
+
+The Private shapes gain a 2nd (now bubble based morale 1-10 stat) reduction of morale to 5 causes retreat, reduct to 0 causes movement of shapes off the board, to left side.
+
+...
