@@ -2,16 +2,20 @@ First release:
 
 A 2-D 50x50 board, white background, black lines.  67+16 green pieces.  67+16 blue pieces.
 
-3 infantry squads - (3 +1 ) x3 + 2 = 27 infantry, 9 (3rd) Sergeants, 6 2nd (Staff) Sergeants
+3 infantry squads - (3 + 1 ) x 3 + 2 = 27 infantry, 9 (3rd) Sergeants, 6 2nd (Staff) Sergeants
 1 Second Lieutenant, 1 1st Sergeant
 
 Represented by upside-down slim triangle, with P S & L lettering inside (Premier Soccer League - unintended de-ackronymization, this is a board simulation).
 Opponents triangle's are flipped.
 
 1 projectile force squad (3 + 1) * 3 + 2 = 9 archers/slingers, 3 2nd Sergeants, 2 1st Sergeants
+
 messaging personnel 3 per squad = 9
+
 off board on right side of the board on the half of their force (16 med personnel - 1 per infantry team + 2 @ squad + 1 @ platoon = 9 medics + 6 paramedic 2nd Sergeants + 1 field practitioner 1st Sergeant ) x 2 opposing sides
+
 med personnel has a + sign on the figure
+
 messaging personnel has a circle on the figure
 
 Represented by right-side-up slim triangle, opponents flipped
@@ -40,3 +44,7 @@ Simulation is won when the opposing leutenant leaves the map on their side of th
 9/12/2025
 
 PS is recovered when there is no conflicting opposing Private unit pressure at 1 point per 3 turns.
+
+9/12/25
+
+In case of a knockout or bad vital readouts armor immediately moves the figure to the right side of the screen.
