@@ -6,4 +6,6 @@ The morale lieutenant position is introduced.
 
 The Private shapes gain a 2nd (now bubble based morale 1-10 stat) reduction of morale to 5 causes retreat, reduct to 0 causes movement of shapes off the board, to left side.
 
+Simulation is ended when both platoon commanders are at the edge of their end of the map and continue off the map the following turn.
+
 ...
