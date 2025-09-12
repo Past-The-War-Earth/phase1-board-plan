@@ -8,4 +8,8 @@ The Private shapes gain a 2nd (now bubble based morale 1-10 stat) reduction of m
 
 Simulation is ended when both platoon commanders are at the edge of their end of the map and continue off the map the following turn.
 
+9/12/2025
+
+Text communication between commanders of the same unit is introduced.
+
 ...
