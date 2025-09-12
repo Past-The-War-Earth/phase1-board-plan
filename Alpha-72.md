@@ -21,3 +21,7 @@ Medical personnel units move around or with the units in the same square, at one
 ?? Tactical points reduce at 1 per turn when there has been no commands.  It increases by 1 with every command. Command to hold ground for 1-3 turns is introduced, with same number of point increases reducing at one per turn ??
 
 Movement and range attack commands move to Tactical commander.
+
+In case of a high AWU risk knockout armor immediately moves the figure with a Z autonomously to the field practitioner.
+
+In case of bad vital readouts armor immediately moves the figure with the ? sign to the field hospital.
