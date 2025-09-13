@@ -1,4 +1,4 @@
-Rough style monotone figures. On body relaxed limbs.
+Rough style monotone figures. Ready limbs on body.
 
 Tactical officer is introduced
 
