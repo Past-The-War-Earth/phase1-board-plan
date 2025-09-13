@@ -12,10 +12,6 @@ Opponents triangle's are flipped.
 
 messaging personnel 3 per squad = 9
 
-off board on right side of the board on the half of their force (16 med personnel - 1 per infantry team + 2 @ squad + 1 @ platoon = 9 medics + 6 paramedic 2nd Sergeants + 1 field practitioner 1st Sergeant ) x 2 opposing sides
-
-med personnel has a + sign on the figure
-
 messaging personnel has a circle on the figure
 
 Represented by right-side-up slim triangle, opponents flipped
