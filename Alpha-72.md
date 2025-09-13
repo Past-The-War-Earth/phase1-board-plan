@@ -1,4 +1,4 @@
-All figures become static/non-animated 3d shapes of the quality that can be uniformly achieved in the scheduled year of development (at free time).  Proper coloring may be introduced.
+Rough style monotone figures. On body relaxed limbs.
 
 Tactical officer is introduced
 
