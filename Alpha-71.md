@@ -4,13 +4,15 @@ The figures become 3d cones with small circles added on top them.  The view beco
 
 The morale lieutenant position is introduced.
 
+Female paramedics are introduced 2 per squad.
+
+med personnel has a + sign on the figure
+
 The Private shapes gain a 2nd (now bubble based morale 1-10 stat) reduction of morale to 5 causes retreat, reduct to 0 causes movement of shapes off the board, to left side.
 
 Simulation is ended when both platoon commanders are at the edge of their end of the map and continue off the map the following turn.
 
-9/12/2025
-
 Text communication between commanders of the same unit is introduced.
 
 Morale is recovered at 1 point per 2 turns when health of all Privates in the team is above 5.  ?Morale is reduced in the reverse order, when health of any private in the team is below 5?
-...
+
