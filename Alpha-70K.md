@@ -10,6 +10,8 @@ Opponents triangle's are flipped.
 
 1 projectile force squad (3 + 1) * 3 + 2 = 9 archers/slingers, 3 2nd Sergeants, 2 1st Sergeants
 
+Immobilized privates remain on field with Z icon.
+
 messaging personnel 3 per squad = 9
 
 messaging personnel has a circle on the figure
