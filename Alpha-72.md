@@ -14,7 +14,14 @@ Simulation is ended when all 3 Company commanders are at the edge of their end o
 
 Update: 9/12/2025
 
-Medical Personnel Units are introduced.  Medic approaches a Private and when adjacent the Private shape lowers backwards on it's shield.  Parametic Units evaculate the on-the-shield Private shape to either the now Field Hospital abstract tent shape on the right (of health is below 3) or to the field practicioner (if health below 5). On field recovery is one unit per turn.  Physical Commander gains the evacuation command down to 2 unit levels below.  Command from Company level is interpreted at Platoon level commander.
+Field Hospital is introduced on right side of screen for both opposing sides.
+
+Starting the top/bottom of the map
+
+Two nurses with a space betwen for a private, taking up 45 squares height-wize on map.
+
+
+Physical Commander gains the evacuation command down to 2 unit levels below.  Command from Company level is interpreted at Platoon level commander.
 
 Medical personnel units move around or with the units in the same square, at one square per turn.
 
