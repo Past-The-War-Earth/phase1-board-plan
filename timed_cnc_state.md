@@ -7,18 +7,26 @@ SUM(Physics, Tactics, Morale)
 
 range
 
-MIN(20, SUM(0-10, 0-10, 0-10)) = 30 to 20
+SUM(0-10, 0-10, 0-10) = 30 to 0
 
 ## Machine Factor
 
-MIN(95, 100 - MAX(Per_Body_Part_Hardware_Failure) * 250 - Software_Error_Rate * 250) = 100 to 95
+MAX(10, MIN(1, Per_Body_Part_Hardware_Failure * 100 - Software_Error_Rate * 100) / 20) = 10 to 0
 
 ## Combined Factor
 
-Human Factor / 105 - Machine Factor
+Human Factor / Machine Factor
 
-(30 to 20) / (5 to 10) = 6 to 2
+(30 to 0) / (1 to 10) = 30 to 0
 
-At the beginning of a simulation the top commanders of opposing parties will agree upon the lowest acceptable NLNM command and control state in the range of 4 to 2, before the simulation begins.  The first oponent below the selected number retreats from the simulated battle.
+Example values
+
+30 / 5 = 6
+25 / 5 = 5
+20 / 5 = 4
+30 / 10 = 3
+20 / 10 = 2
+
+At the beginning of a simulation the top commanders of opposing parties will agree upon the lowest acceptable NLNM command and control state in the range of 4 to 2 in half point increments, before the simulation begins.  The first oponent below the selected number retreats from the simulated battle.
 
 From the very beginning (Alpha-70K) this will be built in based on two Reasoning Knots (RK) (upper and lower), per simulated participant.
