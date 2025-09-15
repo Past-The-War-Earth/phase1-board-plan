@@ -1,3 +1,5 @@
+# A-72 Rules
+
 Rough style monotone figures. Ready limbs on body.
 
 Tactical officer is introduced.
