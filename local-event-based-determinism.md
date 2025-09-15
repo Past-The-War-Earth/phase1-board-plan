@@ -1,4 +1,4 @@
-# Thought of 9/11/2025 tied to [timed CNC state](./timed_cnc_state.md) 9/12/2025
+# Event ordered
 
 Starting with ~In~ the single participant (Alpha~70*K)~, all non-participant determined factors will be precomputed based on a network query of a metro-area local social event in one of the two available Metro Area locations:  St. Petersburg/Leningrad, Russian Federation & Seattle, Washington USA
 
