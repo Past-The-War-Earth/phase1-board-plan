@@ -2,7 +2,7 @@
 Plan for Phase 1 - "grandpa's board"
 
 ## Why now
-Yes listening to children's short stories with my children is way more important - if I don't start there all of this can go down the can now.  But I gotta write this stuff that's been directed to me down to focus on my children to begin with!
+Yes, listening to children's short stories with my children is more important than NLNM Simulation work!  If I don't start with what matters most the rest doesn't matter.
 
 ## History
 [The now connected beginnings](https://github.com/Past-The-War-Earth/phase1-board-plan/blob/main/The_now_remembered_beginnings.md)
