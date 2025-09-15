@@ -1,4 +1,4 @@
-First release:
+# A~70 Rules
 
 A 2-D 50x50 board, white background, black lines.  68 green pieces.  68 blue pieces.
 
