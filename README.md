@@ -1,5 +1,4 @@
-# phase1-board-plan
-Plan for Phase 1 - "grandpa's board"
+# Phase 1 - "grandpa's board"
 
 ## Why now
 Yes, listening to children's short stories with my children is more important than NLNM Simulation work!  If I don't start with what matters most the rest doesn't matter.
