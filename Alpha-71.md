@@ -1,4 +1,4 @@
-Second alpha release
+# A-71 Rules
 
 The figures become 3D cones with small circles added on top them.  The view becomes overhead 3d @ 50 unit height, right over the lieutenant's position.  No more flipping of shapes since the oval shield position is now in 3D.
 
@@ -13,4 +13,3 @@ The Private shapes gain a 2nd (now bubble based morale 1-10 stat) reduction of m
 Text communication between commanders of the same unit is introduced.
 
 Morale is recovered at 1 point per 2 turns when health of all Privates in the team is above 6.  Morale is reduced in the reverse order, when health of any on-field private in the team is below 5.
-
