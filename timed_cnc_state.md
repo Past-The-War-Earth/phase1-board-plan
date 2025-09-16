@@ -22,9 +22,13 @@ Human Factor / Machine Factor
 Example values
 
 30 / 5 = 6
+
 25 / 5 = 5
+
 20 / 5 = 4
+
 30 / 10 = 3
+
 20 / 10 = 2
 
 At the beginning of a simulation the top commanders of opposing parties will agree upon the lowest acceptable NLNM command and control state in the range of 4 to 2 in half point increments, before the simulation begins.  The first oponent below the selected number retreats from the simulated battle.
