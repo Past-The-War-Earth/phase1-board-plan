@@ -29,4 +29,4 @@ Example values
 
 At the beginning of a simulation the top commanders of opposing parties will agree upon the lowest acceptable NLNM command and control state in the range of 4 to 2 in half point increments, before the simulation begins.  The first oponent below the selected number retreats from the simulated battle.
 
-From the very beginning (Alpha-70K) this will be built in based on two Reasoning Knots (RK) (upper and lower), per simulated participant.
+From the very beginning (Alpha-70K) this will be built in based on two Reasoning Knots (RK) (upper and lower), per simulated participant.  These will be the sources of sensor events that will determine Private Health as well as the state of Hardware.  The Software error rate will be determined based on Health Reduction outcomes that the software missed (starting with [Phase 1.2](https://github.com/Past-The-War-Earth/NLNM-combat-simulation/issues/1)).
