@@ -1,4 +1,4 @@
-# A-72 Rules
+# 1.3 Rules
 
 Rough style monotone figures. Ready limbs on body.
 
@@ -16,8 +16,7 @@ Simulation is ended when all 3 Company commanders are at the edge of their end o
 
 Field Hospital is introduced on right side of screen for both opposing sides.
 
-Starting the top/bottom of the map, two nurses with a space betwen for a private, taking up 45 squares height-wize on map.
-
+Starting the top/bottom of the map, two nurses with a space between for a private, taking up 45 squares height-wize on map.
 
 Physical Commander gains the evacuation command down to 2 unit levels below.  Command from Company level is interpreted at Platoon level commander.
 
