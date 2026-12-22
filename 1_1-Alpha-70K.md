@@ -40,6 +40,6 @@ In case of a knockout or bad vital readouts armor immediately starts moving the 
 
 ## The vision for the long term
 
-An idea that visited me during the original development of the rules of simulation was that of a regulated and organized small-scale contest of honor between younger men of age, controlled by their elders and observed by seniors, in a civilian setting.  I imagine that not much protective gear other than boxing gloves and helmets would be needed.
+An idea that visited me during the original development of the rules of simulation was that of a regulated and organized small-scale territory-control contest of honor between younger men of age, controlled by their elders and observed by seniors, in a civilian setting.  Below the belt, head and neck blows and attacking from the back or attacking non-standing participants would be disallowed and I imagine that not much protective gear other than boxing gloves and helmets would be needed.
 
 :)
