@@ -37,3 +37,9 @@ Simulation is won when the opposing lieutenant leaves the map on their side of t
 PS is recovered when there is no conflicting opposing Private unit pressure at 1 point per 3 turns.
 
 In case of a knockout or bad vital readouts armor immediately starts moving the figure to the right side of the screen.
+
+## The vision for the long term
+
+An idea that visited me during the original development of the rules of simulation was that of a regulated and organized small-scale contest of honor between younger men of age, controlled by their elders and observed by seniors, in a civilian setting.  I imagine that not much protective gear other than boxing gloves and helmets would be needed.
+
+:)
