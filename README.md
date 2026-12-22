@@ -1,5 +1,14 @@
 # Phase 1 - "grandpa's board"
 
+## Purpose
+
+There are two overall purposes of the Non-Lethal, Non-Mutilating No Serious Injury (NLNM) combat simulation:
+
+* Mass participation
+* Development of the [Logical Reasoning Engine](https://github.com/Past-The-War-Earth/ThoughtDialog/issues/5) technology hypothesized to be needed to ensure NLNM outcomes and its mass-testing in a simulated environment.
+
+Phase 1 starts the process with a turn-based simulation in a 50x50 (and in 1.3 100x100) 2D space.
+
 ## When
 Humanity has a period of automation of warfare and NLNM likely won't be relevant [for some time](https://github.com/Past-The-War-Earth/the-struggle-continues-anew.xyz#It-takes-time).  Target time for delivering Phase 1 of the simulation is mid-21st century.
 
