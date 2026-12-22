@@ -23,8 +23,11 @@ Phase 3 is hypothesized to be created by later generations and to be the earlies
 ## History
 [The now connected beginnings](https://github.com/Past-The-War-Earth/phase1-board-plan/blob/main/The_now_remembered_beginnings.md)
 
+## LRE development
+[Separation of development](./Separation_of_LRE_technology_from_tactical_engine.md)
+
 ## Timed CNC State
-[Idea](https://github.com/Past-The-War-Earth/phase1-board-plan/blob/main/timed_cnc_state.md)
+[Initial idea](https://github.com/Past-The-War-Earth/phase1-board-plan/blob/main/timed_cnc_state.md)
 
 ## Local Event Based Determinism
 [Idea](https://github.com/Past-The-War-Earth/phase1-board-plan/blob/main/local-event-based-determinism.md)
