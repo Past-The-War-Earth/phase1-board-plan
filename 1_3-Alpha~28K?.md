@@ -27,3 +27,12 @@ Medical personnel units move with the evacuated unit in the same square, at one 
 Movement and range attack commands move to Tactical commander.
 
 In case of bad vital readouts armor immediately moves the figure with the ? sign to the field hospital.
+
+## Non-commissioned officer combat simulation inner map expansion
+
+The inner map of the non-commissioned officer combat simulation is expanded to 60 x 60.
+
+## Introduction of commissioned officer combat simulation
+With the goal of avoiding combat between [enlisted personnel](./1_2-Alpha~49K%3F.md#introduction-of-non-commissioned-officer-combat) board simulation of LRE augmented, command controlled version of commissioned officer only combat will be implemented.  It is envisioned as one-on-one combat in the 30 x 30 center of the map.  The contest can be agreed to be won or be a draw after each round.
+
+...
